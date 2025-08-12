@@ -1,0 +1,12 @@
+version: "3.9"
+services:
+  fraud-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - CKPT_PATH=artifacts/best.ckpt
+      - GRAPH_PT=data/processed/graph.pt
+      - THRESHOLD=0.5
+    volumes:
+      - .:/app

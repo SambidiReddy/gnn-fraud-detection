@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+env/
+*.egg-info/
+
+# Data & Artifacts
+data/raw/
+data/processed/
+artifacts/
+checkpoints/
+mlruns/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Build
+dist/
+build/

@@ -1,0 +1,19 @@
+dataset:
+  path: data/processed/graph.pt
+model:
+  name: "sage"   # options: sage, gat
+  hidden_dim: 128
+  num_layers: 2
+  dropout: 0.3
+train:
+  batch_size: 1024
+  max_epochs: 25
+  lr: 0.001
+  weight_decay: 0.0005
+  class_weight_pos: 20.0
+  early_stop_patience: 5
+  metric: "average_precision"
+out:
+  ckpt_dir: artifacts
+  mlflow_tracking: false
+seed: 42

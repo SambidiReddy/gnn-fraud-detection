@@ -1,0 +1,8 @@
+%% Mermaid source (render on GitHub via plugin or docs site)
+flowchart LR
+  Raw[Raw Inputs] --> Build[Graph Build]
+  Build --> Data[(PyG Data)]
+  Data --> Train[Train GNN]
+  Train --> CKPT[Checkpoint]
+  CKPT --> API[Serve API]
+  CKPT --> Explain[Explainability]
